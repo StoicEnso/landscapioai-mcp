@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.landscapioai/outdoor-planning",
+  "title": "LandscapioAI",
+  "description": "15 lawn, garden, planting and yard material tools with to-scale drawings; 12 need no sign-in.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.landscapioai.com/chatgpt-landscape-design",
+  "repository": {
+    "url": "https://github.com/StoicEnso/landscapioai-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.landscapioai.com/branding/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.landscapioai.com/api/chatgpt/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "authentication": "none for 12 planning and calculator tools; OAuth 2.1 sign-in only for the 3 tools that open your own LandscapioAI designs",
+      "oauthProtectedResource": "https://www.landscapioai.com/.well-known/oauth-protected-resource/api/chatgpt/mcp",
+      "readOnly": true,
+      "toolCount": 15,
+      "regions": "USDA hardiness zones, US states and UK regions",
+      "docs": "https://github.com/StoicEnso/landscapioai-mcp#readme",
+      "facts": "https://www.landscapioai.com/facts",
+      "llmsTxt": "https://www.landscapioai.com/llms.txt"
+    }
+  }
+}
