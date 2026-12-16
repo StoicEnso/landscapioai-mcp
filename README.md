@@ -1,5 +1,7 @@
 # LandscapioAI MCP: AI Landscape Design & Outdoor Planning Tools
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-stoicenso-landscapioai-mcp-39cddcf5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-stoicenso-landscapioai-mcp-39cddcf5)
+
 Official MCP server documentation and public connectors for **LandscapioAI**: 15 outdoor planning, planting, material and garden calendar tools for AI assistants and agents.
 
 Ask your assistant for a 12-month lawn care plan, this month's garden jobs, a planting border or vegetable bed drawn to scale, the exact amount of mulch, gravel, sod or pavers to buy, a full yard build shopping list, a check of a landscaping quote, or a phased plan for a set budget. Every planner works for a USDA zone, a US state or a UK region, and most tools return a to-scale drawing.
