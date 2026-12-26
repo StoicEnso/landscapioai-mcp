@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.landscapioai/outdoor-planning",
   "title": "LandscapioAI",
-  "description": "15 lawn, garden, planting and yard material tools with to-scale drawings; 12 need no sign-in.",
-  "version": "1.0.0",
+  "description": "18 lawn, garden, planting, yard material and photo makeover tools; to-scale drawings; 13 no sign-in.",
+  "version": "1.1.0",
   "websiteUrl": "https://www.landscapioai.com/chatgpt-landscape-design",
   "repository": {
     "url": "https://github.com/StoicEnso/landscapioai-mcp",
@@ -13,7 +13,9 @@
     {
       "src": "https://www.landscapioai.com/branding/android-chrome-512x512.png",
       "mimeType": "image/png",
-      "sizes": ["512x512"]
+      "sizes": [
+        "512x512"
+      ]
     }
   ],
   "remotes": [
@@ -24,10 +26,10 @@
   ],
   "_meta": {
     "io.modelcontextprotocol.registry/publisher-provided": {
-      "authentication": "none for 12 planning and calculator tools; OAuth 2.1 sign-in only for the 3 tools that open your own LandscapioAI designs",
+      "authentication": "none for 13 planning, calculator and style tools; OAuth 2.1 sign-in only for the 5 tools that work with your own LandscapioAI designs and photo makeovers",
       "oauthProtectedResource": "https://www.landscapioai.com/.well-known/oauth-protected-resource/api/chatgpt/mcp",
-      "readOnly": true,
-      "toolCount": 15,
+      "readOnly": "17 of 18 tools are read-only; start_yard_makeover_from_photo saves a new design to your own account",
+      "toolCount": 18,
       "regions": "USDA hardiness zones, US states and UK regions",
       "docs": "https://github.com/StoicEnso/landscapioai-mcp#readme",
       "facts": "https://www.landscapioai.com/facts",
